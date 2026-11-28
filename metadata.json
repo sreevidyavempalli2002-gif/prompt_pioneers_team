@@ -1,0 +1,8 @@
+{
+  "name": "CareBridge Clinical — AI Readmission Risk & Care Coordination",
+  "description": "AI-assisted hospital readmission risk prediction, explainable clinical risk drivers, prioritized care coordinator worklist, clinician-in-the-loop review, and multilingual patient discharge instructions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
